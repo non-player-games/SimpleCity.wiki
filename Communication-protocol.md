@@ -22,27 +22,6 @@ response
 request-UUID methodName data
 ```
 
-request example
-```
--- 12:01
-UUID-1 getGridData
-
--- 12:01
-UUID-2 getMoney
-```
-
-
-response
-```
--- 12:02
-UUID-2 getMoney
-{JSON data} of money
-
--- 12:03
-UUID-1 getGridData
-{JSON data} of grid
-```
-
 --- MethodName
 ```
 getZoneGrid: number[][],
@@ -65,4 +44,25 @@ enum ZoneType {
     COMMERCIAL,
     INDUSTRIAL
 }
+```
+
+request example
+```
+-- 12:01
+UUID-1 getGridData
+
+-- 12:01
+UUID-2 getMoney
+```
+
+
+response
+```
+-- 12:02
+UUID-2 getMoney
+{JSON data} of money
+
+-- 12:03
+UUID-1 getGridData
+{JSON data} of grid
 ```
