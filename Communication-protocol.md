@@ -1,3 +1,6 @@
+State data format:
+
+```
 {
     zoneGrid: number[][],
     money: number,
@@ -5,6 +8,7 @@
     time: dateTime,
     RCINeed: number[3]
 }
+```
 
 --- communication protocol
 
