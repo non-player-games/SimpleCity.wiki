@@ -44,6 +44,7 @@ UUID-1 getGridData
 ```
 
 --- MethodName
+```
 getZoneGrid: number[][],
 getMoney: number,
 getPeopleLocation: number[][],
@@ -54,11 +55,14 @@ startGame
 quitGame
 
 setZoneGrid: x, y, type?
+```
 
 --- ZoneGrid
+```
 enum ZoneType {
     NONE,
     RESIDENTIAL,
     COMMERCIAL,
     INDUSTRIAL
 }
+```
