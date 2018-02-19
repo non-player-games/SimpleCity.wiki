@@ -33,7 +33,7 @@ getRCINeed: number[3]
 startGame
 quitGame
 
-setZoneGrid: x, y, type?
+setZoneGrid x y type
 
 -- from systems to client
 simulationTick state
