@@ -34,6 +34,9 @@ startGame
 quitGame
 
 setZoneGrid: x, y, type?
+
+-- from systems to client
+simulationTick state
 ```
 
 --- ZoneGrid
