@@ -73,7 +73,7 @@ UUID-1 getGridData
 # General
 The general form of input the simulation system receives is
 ``` 
-uuid methodName varargs
+uuid methodName args
 ```  
 To be more precise, valid commands must match the regex:
 ```
