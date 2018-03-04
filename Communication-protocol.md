@@ -83,73 +83,73 @@ The uuid is to assist the client in knowing what output corresponds to what inpu
 
 ## Methods 
 We will show the various methods for interacting with the simulation system.
-As a convention, we will show input from the client as `[IN] UUID methodName`.
+As a convention, we will show input from the client as `[IN] uuid methodName`.
 The first part in brackets is not actually sent by the client. Rather, it is how
-we differentiate for the reader input from output. For example, starting a game would be shown as:
+we differentiate for the reader input from output. Also, uuid should be replaced with an actual uuis. For example, starting a game would be shown as:
 ```
-[IN] 79da77d7-ab4b-47aa-97c3-966838279305 startGame
+[IN] uuid startGame
 ``` 
-The client's input is: `79da77d7-ab4b-47aa-97c3-966838279305 startGame` 
+And an example of the client's actual input would be: `79da77d7-ab4b-47aa-97c3-966838279305 startGame` 
 
 ### Start Game
 ```
-[IN] 5f8643c6-7ee0-4b1d-97c8-37351a334f96 startGame
-[OUT] 5f8643c6-7ee0-4b1d-97c8-37351a334f96  OK starting game
+[IN]  uuid startGame
+[OUT] uuid  OK starting game
 ``` 
 
 ### Quit Game
 ```
-[IN] 7d5cc352-4150-4af9-980f-45d59788fb58 quitGame
-[OUT] 7d5cc352-4150-4af9-980f-45d59788fb58 OK quitting game
+[IN]  uuid quitGame
+[OUT] uuid OK quitting game
 ```
 
 ### Get Game Time
 ```
-[IN] ecd49d64-bb64-4330-90e3-2d0354d58538 getTime
-[OUT] ecd49d64-bb64-4330-90e3-2d0354d58538 4
+[IN]  uuid getTime
+[OUT] uuid 4
 ```
 
 ### Get Money
 ```
-[IN] 782f25bb-5cb2-4081-95b7-f910579e4cbf getMoney
-[OUT] 782f25bb-5cb2-4081-95b7-f910579e4cbf 100
+[IN]  uuid getMoney
+[OUT] uuid 100
 ```
 
 ### Get Zone Grid
 ```
-[IN] b04c3cad-6a2b-46a0-b654-baf6228aecb3 getZoneGrid
-[OUT] b04c3cad-6a2b-46a0-b654-baf6228aecb3 {"zones":[0,0,0,0],"size":{"x":2,"y":2}}
+[IN]  uuid getZoneGrid
+[OUT] uuid {"zones":[0,0,0,0],"size":{"x":2,"y":2}}
 ```
 
 ### Get People Location
-[IN] 3347a452-6693-418f-a336-6c8edcd3163d getPeopleLocation
-[OUT] 3347a452-6693-418f-a336-6c8edcd3163d {"zones":[0,0,0,0],"size":{"x":2,"y":2}}
+[IN]  uuid getPeopleLocation
+[OUT] uuid {"zones":[0,0,0,0],"size":{"x":2,"y":2}}
 
 ### Get RCI Need
 ```
-[IN] 96762725-16aa-4ad5-8931-dccf63cc618a getRCINeed
-[OUT] 96762725-16aa-4ad5-8931-dccf63cc618a {"residential":0,"commercial":0,"industrial":0}
+[IN] uuid getRCINeed
+[OUT] uuid {"residential":0,"commercial":0,"industrial":0}
 ```
 
 ### Get Zone Grid
 ```
-[IN] ba8acf5b-2ee0-47db-af66-973e7ed9bb9f setZoneGrid 0 0 1
+[IN] uuid setZoneGrid 0 0 1
 ```
 
 ### Quit Game
 ```
-[IN] ba8acf5b-2ee0-47db-af66-973e7ed9bb9f quitGame          
-[OUT] ba8acf5b-2ee0-47db-af66-973e7ed9bb9f OK quitting game
+[IN]  uuid quitGame          
+[OUT] uuid OK quitting game
 ```
 
 ### Error
 ```
-[IN] 
-[OUT] ba8acf5b-2ee0-47db-af66-973e7ed9bb9f ERR error message
+[IN]  uuid some badly formed input
+[OUT] uuid ERR error message
 ```
 
 ### Shutdown
 ```
-[IN] ba8acf5b-2ee0-47db-af66-973e7ed9bb9f shutdown
-[OUT] ba8acf5b-2ee0-47db-af66-973e7ed9bb9f OK shutting down simulation systems process
+[IN]  uuid shutdown
+[OUT] uuid OK shutting down simulation systems process
 ```
