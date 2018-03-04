@@ -78,7 +78,8 @@ uuid methodName varargs
 To be more precise, valid commands must match the regex:
 ```
 ^([0-9a-f-]{36})\s+([a-zA-Z]+)(\s+(.+))?$
-````
+```
+The uuid is to assist the client in knowing what output corresponds to what input. Basically, if a command returns output, then whatever the uuid passed in with the input command will be the uuid of the output command.
 
 ## Methods 
 We will show the various methods for interacting with the simulation system.
@@ -95,3 +96,15 @@ The client's input is: `79da77d7-ab4b-47aa-97c3-966838279305 startGame`
 [IN] 5f8643c6-7ee0-4b1d-97c8-37351a334f96 startGame
 [OUT] 5f8643c6-7ee0-4b1d-97c8-37351a334f96  OK starting game
 ``` 
+
+### Quit Game
+```
+7d5cc352-4150-4af9-980f-45d59788fb58 quitGame
+7d5cc352-4150-4af9-980f-45d59788fb58 OK quitting game
+```
+
+### Get Game Time
+```
+ecd49d64-bb64-4330-90e3-2d0354d58538 getTime
+ecd49d64-bb64-4330-90e3-2d0354d58538 4
+```
