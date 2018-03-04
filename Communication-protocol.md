@@ -85,7 +85,7 @@ The uuid is to assist the client in knowing what output corresponds to what inpu
 We will show the various methods for interacting with the simulation system.
 As a convention, we will show input from the client as `[IN] uuid methodName`.
 The first part in brackets is not actually sent by the client. Rather, it is how
-we differentiate for the reader input from output. Also, uuid should be replaced with an actual uuis. For example, starting a game would be shown as:
+we differentiate for the reader input from output. Also, uuid should be replaced with an actual uuid. For example, starting a game would be shown as:
 ```
 [IN] uuid startGame
 ``` 
@@ -122,12 +122,14 @@ And an example of the client's actual input would be: `79da77d7-ab4b-47aa-97c3-9
 ```
 
 ### Get People Location
+```
 [IN]  uuid getPeopleLocation
 [OUT] uuid {"zones":[0,0,0,0],"size":{"x":2,"y":2}}
+```
 
 ### Get RCI Need
 ```
-[IN] uuid getRCINeed
+[IN]  uuid getRCINeed
 [OUT] uuid {"residential":0,"commercial":0,"industrial":0}
 ```
 
