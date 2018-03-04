@@ -135,8 +135,9 @@ And an example of the client's actual input would be: `79da77d7-ab4b-47aa-97c3-9
 
 ### Get Zone Grid
 ```
-[IN] uuid setZoneGrid 0 0 1
+[IN] uuid setZoneGrid x y zone
 ```
+x, y, and z are unsigned integers. The x and y arguments correspond to a grid x and y location. Zone is the numeric representation of the Zone enum.
 
 ### Quit Game
 ```
