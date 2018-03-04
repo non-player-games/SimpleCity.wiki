@@ -89,3 +89,9 @@ we differentiate for the reader input from output. For example, starting a game 
 [IN] 79da77d7-ab4b-47aa-97c3-966838279305 startGame
 ``` 
 The client's input is: `79da77d7-ab4b-47aa-97c3-966838279305 startGame` 
+
+### Start Game
+```
+[IN] 5f8643c6-7ee0-4b1d-97c8-37351a334f96 startGame
+[OUT] 5f8643c6-7ee0-4b1d-97c8-37351a334f96  OK starting game
+``` 
